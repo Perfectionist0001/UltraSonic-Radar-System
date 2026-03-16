@@ -1,0 +1,25 @@
+🏗 Project Architecture
+            +----------------------+
+            |   Ultrasonic Sensor  |
+            |      HC-SR04         |
+            +----------+-----------+
+                       |
+                       |
+                Distance Data
+                       |
+                       v
+            +----------------------+
+            |      Arduino         |
+            |   (Microcontroller)  |
+            +----------+-----------+
+                       |
+                       | Serial Communication
+                       |
+                       v
+            +----------------------+
+            |      Processing      |
+            |   Radar GUI System   |
+            +----------+-----------+
+                       |
+                       v
+               Radar Visualization
